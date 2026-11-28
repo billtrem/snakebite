@@ -1,9 +1,5 @@
 # Snakebite
 
-Single-page static film website. Edit `index.html` to update the film information and announcements. Open it directly in a browser for local preview.
+Static Caddy website for Railway. Home: `/`; Casting: `/casting/`; Crew: `/crew/`. All 45 audition PDFs are in `auditions/`. The shared footer is included in all three HTML pages and posts directly to the original Mailchimp audience.
 
-## Railway
-
-Deploy this repository as a Railway service. The root Dockerfile serves the site with Caddy, listening on Railway's PORT environment variable (8080 by default). No database, Python packages or secrets are required.
-
-Generate a Railway domain to test the deployment. Add the desired custom domain in the service's Networking settings, then use the DNS records Railway supplies in Cloudflare. Follow Railway's domain verification instructions.
+Extract these files into your existing repository folder, retaining its hidden `.git` directory. Commit and push to main. The ZIP intentionally excludes `.git`. Test a newsletter signup on the deployed website.
