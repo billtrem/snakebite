@@ -4,3 +4,4 @@ COPY index.html style.css /srv/
 COPY casting /srv/casting
 COPY crew /srv/crew
 COPY auditions /srv/auditions
+COPY images /srv/images
