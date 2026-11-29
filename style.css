@@ -21,3 +21,13 @@
 .credits dd {max-width:100%; overflow-wrap:anywhere;}
 @media(max-width:850px) {.credits {grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px;}}
 @media(max-width:540px) {.credits {grid-template-columns:minmax(0,1fr); max-width:340px; gap:28px;}}
+
+/* Casting character directory */
+.role .role-meta,.supporting-role .role-meta{font-size:13px;color:#555;margin:0 0 8px}
+.role p:last-child,.supporting-role p:last-child{margin-bottom:0}
+.supporting-roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;text-align:left}
+.supporting-role{min-width:0;padding:16px 0;border-bottom:1px solid #d9d9d9}
+.supporting-role h3{font-size:17px;margin:0 0 7px}
+.supporting-role p{font-size:15px;margin:0 0 8px}
+@media(max-width:850px){.supporting-roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.supporting-roles{grid-template-columns:1fr}}

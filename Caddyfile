@@ -4,5 +4,6 @@
     redir /index.html / 308
     redir /crew/index.html /crew/ 308
     redir /casting/index.html /casting/ 308
+    respond /auditions/* 404
     file_server
 }
