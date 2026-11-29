@@ -1,5 +1,8 @@
 :{$PORT:8080} {
     root * /srv
     encode gzip zstd
+    redir /index.html / 308
+    redir /crew/index.html /crew/ 308
+    redir /casting/index.html /casting/ 308
     file_server
 }
